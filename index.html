@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Fatwa Maulana</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">FM<span>.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#skills">Skill</a></li>
+      <li><a href="#projects">Project</a></li>
+      <li><a href="#contact">Kontak</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger">☰</button>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <p class="hero-tag">👋 Halo, saya</p>
+      <h1 class="hero-name">Fatwa Maulana</h1>
+      <h2 class="hero-role">Mahasiswa Semester 4 · Teknik Informatika</h2>
+      <p class="hero-desc">Saya memiliki minat di bidang pemrograman, web development, jaringan komputer, database, dan artificial intelligence. Universitas Islam Riau.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">Lihat Project</a>
+        <a href="#contact" class="btn-ghost">Hubungi Saya</a>
+      </div>
+    </div>
+    <div class="hero-avatar">
+      <div class="avatar-ring">
+        <img src="foto.jpeg" alt="Fatwa Maulana" class="avatar-img" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">Tentang Saya</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Saya adalah mahasiswa semester 4 yang memiliki minat pada bidang pemrograman, web development, jaringan komputer, database dan artificial intelligence.</p>
+          <p style="margin-top:1rem;">Saya terus belajar dan mengembangkan diri untuk menjadi developer yang handal, dengan pengalaman membangun berbagai proyek akademik.</p>
+        </div>
+        <div class="data-diri">
+          <h3>Data Diri</h3>
+          <table class="info-table">
+            <tr><td class="info-label">Nama</td><td>Fatwa Maulana</td></tr>
+            <tr><td class="info-label">NIM</td><td>243510587</td></tr>
+            <tr><td class="info-label">Status</td><td>Mahasiswa</td></tr>
+            <tr><td class="info-label">Semester</td><td>4</td></tr>
+            <tr><td class="info-label">Universitas</td><td>UIR</td></tr>
+            <tr><td class="info-label">Prodi</td><td>Teknik Informatika</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <h2 class="section-title">Skill</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">🌐</div>
+          <h3>HTML</h3>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          <span class="skill-pct">90%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <h3>CSS</h3>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          <span class="skill-pct">80%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🐘</div>
+          <h3>PHP</h3>
+          <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          <span class="skill-pct">70%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🗄️</div>
+          <h3>MySQL</h3>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          <span class="skill-pct">75%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🔗</div>
+          <h3>Cisco Networking</h3>
+          <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+          <span class="skill-pct">65%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🐙</div>
+          <h3>Git & GitHub</h3>
+          <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+          <span class="skill-pct">72%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title">CRUD Project</h2>
+      <div class="crud-toolbar">
+        <button class="btn-primary" id="btnTambah">+ Tambah Project</button>
+      </div>
+      <div class="form-card" id="formCard" style="display:none;">
+        <h3 id="formTitle">Tambah Project</h3>
+        <div class="form-group">
+          <label>Nama Project</label>
+          <input type="text" id="inputNama" placeholder="Nama project..." />
+        </div>
+        <div class="form-group">
+          <label>Deskripsi</label>
+          <input type="text" id="inputDesc" placeholder="Deskripsi singkat..." />
+        </div>
+        <div class="form-group">
+          <label>Teknologi</label>
+          <input type="text" id="inputTech" placeholder="HTML, CSS, JS..." />
+        </div>
+        <div class="form-actions">
+          <button class="btn-primary" id="btnSimpan">Simpan</button>
+          <button class="btn-ghost" id="btnBatal">Batal</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="project-table" id="projectTable">
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Nama Project</th>
+              <th>Deskripsi</th>
+              <th>Teknologi</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="projectBody"></tbody>
+        </table>
+        <p class="empty-msg" id="emptyMsg" style="display:none;">Belum ada project. Klik "+ Tambah Project" untuk mulai.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <h2 class="section-title">Kontak</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p>Punya pertanyaan atau ingin berkolaborasi? Hubungi saya melalui form ini atau lewat kontak di bawah.</p>
+          <div class="contact-items">
+            <div class="contact-item">📧 <span>fatwa@email.com</span></div>
+            <div class="contact-item">🏛️ <span>Universitas Islam Riau</span></div>
+            <div class="contact-item">🐙 <span>github.com/fatwamaulana</span></div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <input type="text" placeholder="Nama kamu" required />
+          <input type="email" placeholder="Email kamu" required />
+          <textarea rows="4" placeholder="Pesan kamu..." required></textarea>
+          <button type="submit" class="btn-primary">Kirim Pesan ✉️</button>
+        </form>
+      </div>
+      <div class="toast" id="toast">✅ Pesan terkirim!</div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 <strong>Fatwa Maulana</strong> · Teknik Informatika UIR</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
